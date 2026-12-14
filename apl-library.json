@@ -1,0 +1,20 @@
+{
+  "name": "imas_data_dictionaries",
+  "package": "imas-data-dictionaries",
+  "version": "1.0.0",
+  "title": "مكتبة imas_data_dictionaries للغة APL",
+  "description": "مكتبة imas_data_dictionaries للغة APL. كلمات عربية للغة APL تلف حزمة imas_data_dictionaries.",
+  "entry": "imas_data_dictionaries_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "imas-data-dictionaries"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "imas_data_dictionaries"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-imas_data_dictionaries"
+}
